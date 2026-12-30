@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "tickchain",
+    "name": "TickChain",
+    "description": "Client-side double-input timing utility for axe-to-mace and other fast hotbar PvP combos.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "authorList": ["TickChain"],
+    "credits": "TickChain",
+    "logoFile": "assets/tickchain/icon.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

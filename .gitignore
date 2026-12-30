@@ -1,0 +1,10 @@
+# Local Gradle state and generated outputs
+.gradle/
+**/.gradle/
+build/
+**/build/
+
+# Local research, downloaded toolchains, and game run directory
+.research/
+.tooling/
+legacy-1.8.9/run/

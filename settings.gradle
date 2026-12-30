@@ -1,0 +1,18 @@
+pluginManagement {
+    repositories {
+        maven { name = 'Fabric'; url = 'https://maven.fabricmc.net/' }
+        gradlePluginPortal()
+    }
+}
+rootProject.name = 'tickchain-root'
+include 'shared-core'
+include 'mc26.3'
+project(':mc26.3').projectDir = file('versions/mc26.3')
+include 'mc26.4'
+project(':mc26.4').projectDir = file('versions/mc26.4')
+include 'mc26.2'
+project(':mc26.2').projectDir = file('versions/mc26.2')
+include 'mc26.1'
+project(':mc26.1').projectDir = file('versions/mc26.1')
+include 'mc1.21.11'
+project(':mc1.21.11').projectDir = file('versions/mc1.21.11')
